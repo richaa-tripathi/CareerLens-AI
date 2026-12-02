@@ -47,7 +47,7 @@ CareerLens AI is an AI-powered career assistance platform designed to help job s
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/richaa-tripathi/CareerLens-AI.git
 ```
 
 ### 2. Open the project directory
@@ -135,6 +135,68 @@ AI-Powered Career Insights
 Interview Preparation and Career Guidance  
 ↓  
 Final Career Report
+
+## 📸 Application Screenshots
+
+
+## 📸 Application Screenshots
+
+### 1. Login and Account Creation
+
+![Login](assets/Screenshots/Login.png)
+
+![Create Account](assets/Screenshots/Create%20Account.png)
+
+### 2. Dashboard
+
+![Dashboard 1](assets/Screenshots/Dashboard%281%29.png)
+
+![Dashboard 2](assets/Screenshots/Dashboard%282%29.png)
+
+![Dashboard 3](assets/Screenshots/Dashboard%283%29.png)
+
+![Dashboard 4](assets/Screenshots/Dashboard%284%29.png)
+
+### 3. Resume Management and Analysis
+
+![Resume Upload](assets/Screenshots/Ressume%20upload.png)
+
+![Resume Analysis 1](assets/Screenshots/Resume%20analysis%281%29.png)
+
+![Resume Analysis 2](assets/Screenshots/Resume%20analysis%282%29.png)
+
+![Resume Analysis 3](assets/Screenshots/Resume%20analysis%283%29.png)
+
+### 4. Career Recommendations and Skill Gap Analysis
+
+![Career Recommendations](assets/Screenshots/Career%20recommendations%281%29.png)
+
+![Career Recommendation](assets/Screenshots/career%20recommendation%282%29.png)
+
+![Skill Gap Analyzer 1](assets/Screenshots/skill%20gap%20analyser%281%29.png)
+
+![Skill Gap Analyzer 2](assets/Screenshots/skill%20gap%20analyser%282%29.png)
+
+### 5. Interview and Learning
+
+![Mock Interview](assets/Screenshots/Mock%20interveiw.png)
+
+![Learning Roadmap](assets/Screenshots/Learning%20Roadmap.png)
+
+![Technical Skill Assessment 1](assets/Screenshots/Technical%20skill%20assesment%281%29.png)
+
+![Technical Skill Assessment 2](assets/Screenshots/Technical%20skill%20assesment%282%29.png)
+
+### 6. Job Tracking and Reports
+
+![Job Description](assets/Screenshots/job%20Description.png)
+
+![Job Application Tracker](assets/Screenshots/Job%20application%20tracker.png)
+
+![Final Career Report](assets/Screenshots/Final%20career%20report.png)
+
+![Profile Settings](assets/Screenshots/profile%20setting.png)
+
 
 ## 🔐 Security
 
